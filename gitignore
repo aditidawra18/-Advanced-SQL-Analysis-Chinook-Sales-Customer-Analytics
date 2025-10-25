@@ -1,0 +1,26 @@
+# Database artifacts
+*.bak
+*.sqlproj
+*.db
+*.mdf
+*.ldf
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Editor directories
+.vscode/
+.idea/
+
+# Python environments (if used for testing)
+venv/
+env/
+
+# ER diagram exports
+*.png
+*.jpeg
